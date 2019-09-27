@@ -1,7 +1,7 @@
-[首页](/)
+[首页]()
 
-[第一章](/Content-Index)
+[第一章](Content-Index)
 
-# 1. [第一节](/Content-Index-1)
-###   --- [子目录](/Content-Index-1-1)
-# 3. [第二节](/Content-Index-2)
+# 1. [第一节](Content-Index-1)
+###   --- [子目录](Content-Index-1-1)
+# 3. [第二节](Content-Index-2)
