@@ -1,4 +1,4 @@
-[首页](/)
+[首页](https://github.com/cupandcup/httpdemo/wiki)
 
 [第一章](Content-Index)
 
